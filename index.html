@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Трекер привычек</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Трекер привычек</h1>
+      <form id="habit-form" autocomplete="off">
+        <input id="habit-name" type="text" placeholder="Новая привычка" maxlength="60" />
+        <button type="submit">Добавить</button>
+      </form>
+      <p id="error" class="error" role="alert"></p>
+      <p id="empty" class="empty">Пока пусто. Добавь первую привычку.</p>
+      <ul id="habit-list"></ul>
+    </main>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
